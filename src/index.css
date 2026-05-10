@@ -31,3 +31,86 @@ select,
 textarea {
   font: inherit;
 }
+
+@keyframes growmint-pulse-dot {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.5;
+    transform: scale(0.7);
+  }
+}
+
+@keyframes growmint-tri-left {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+
+  50% {
+    opacity: 0.85;
+  }
+}
+
+@keyframes growmint-tri-right {
+  0%,
+  100% {
+    opacity: 0.85;
+  }
+
+  50% {
+    opacity: 0.35;
+  }
+}
+
+@keyframes growmint-loader-bar {
+  0% {
+    width: 0%;
+  }
+
+  100% {
+    width: 100%;
+  }
+}
+
+.growmint-loader-left {
+  animation: growmint-tri-left 1.8s ease-in-out infinite;
+  transform-origin: 36px 32px;
+}
+
+.growmint-loader-right {
+  animation: growmint-tri-right 1.8s ease-in-out infinite;
+  transform-origin: 36px 32px;
+}
+
+.growmint-loader-dot {
+  animation: growmint-pulse-dot 1.8s ease-in-out infinite;
+  transform-origin: 36px 9px;
+}
+
+.growmint-loader-bar {
+  animation: growmint-loader-bar 2.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@keyframes scheme-ticker {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.scheme-ticker {
+  animation: scheme-ticker 28s linear infinite;
+  padding-left: 1rem;
+}
+
+.scheme-ticker:hover {
+  animation-play-state: paused;
+}
